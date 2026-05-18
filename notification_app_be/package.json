@@ -1,0 +1,9 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "top10": "node notifications_top10.js"
+  }
+}
